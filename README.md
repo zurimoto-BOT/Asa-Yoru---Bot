@@ -9,9 +9,9 @@
 
 ---
 
-## 🧠 **¿Qué es NaufraBot V7?**
+## 🧠 **¿Qué es Asa/Yoru-Bot?**
 
-🔥 **NaufraBot V7** es una versión mejorada del clásico bot de WhatsApp, totalmente optimizado para funcionar 24/7 en cualquier servidor y completamente gratuito en termux, con **más comandos, rendimiento y estabilidad**.
+🔥 **Asa/Yoru-Bot** es una versión mejorada del clásico bot de WhatsApp, totalmente optimizado para funcionar 24/7 en cualquier servidor y completamente gratuito en termux, con **más comandos, rendimiento y estabilidad**.
 
 - 🚀 Compatible con la última versión de **Baileys**
 - 💬 Juegos RPG integrados
@@ -22,9 +22,6 @@
 
 ---
 
-## 🌐 **Página NaufraBot Base (cuentas, NaufraCoins y PayPal)**
-
-Abre la página `https://bot.naufrabot.com`. Ahí cada persona entra con **Google**, recibe **100 NaufraCoins**, conecta hasta **3 números** como bot y cambia su **nombre, foto, prefijo y API key**.
 
 Nuevo comando: `/setclave TU_CLAVE` (dueño) guarda la API key desde WhatsApp.
 
