@@ -1,5 +1,5 @@
 <h1 align="center">
-✨🚀 <span style="color:#00FFAA;">NaufraBot V7</span> 🤖💚
+✨▪️ <span style="color:#00FFAA;">Asa/Yoru-Bot</span> ▪️✨
 </h1>
 
 <p align="center">
