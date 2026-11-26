@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://i.postimg.cc/V6bypf9B/20261123-102312.jpg" width="300" alt="NaufraBot V7" />
+  <img src="https://i.postimg.cc/FH5mdBTT/d1b4644cffa592231563e9da6ab85e94.jpg" width="300" alt="NaufraBot V7" />
 </p>
 
 
